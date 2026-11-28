@@ -33,11 +33,17 @@ The scores are qualitative and based on one conversation. Speech-understanding a
 - The exchange about the user's location (Lagos) showed repeated misunderstanding and ineffective conversational repair.
 - Some follow-up questions and transitions were repetitive.
 
-## Repository map
-- `evaluation/` — report, scoring matrix, findings
-- `test-cases/` — proposed tests, not yet executed
-- `evidence/` — conversation summary and evidence limitations
-- `methodology/` — evaluation process and reproducibility guidance
+## Repository contents
+
+- "evaluation-report.md" — Overall evaluation and scorecard
+- "scoring-matrix.md" — Evaluation scores and assessment criteria
+- "findings-and-recommendations.md" — Key observations and improvement recommendations
+- "speech-understanding.md" — Speech-understanding test cases
+- "emotional-intelligence.md" — Emotional-intelligence test cases
+- "context-retention.md" — Context-retention test cases
+- "boundary-management.md" — Boundary-management test cases
+- "conversation-summary.md" — Summary of the evaluated conversation
+- "evaluation-methodology.md" — Evaluation process and methodology
 
 ## Privacy and evidence
 This repository intentionally excludes the original recording, private Canva link, and full transcript. Obtain permission before publishing recordings, identifiable information, or third-party material. Use only short, necessary excerpts and redact personal details.
