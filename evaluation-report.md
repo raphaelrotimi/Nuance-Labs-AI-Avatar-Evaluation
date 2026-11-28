@@ -49,7 +49,7 @@ The discussion moved through several topics and reached the user's interest in b
 ## 5. Overall verdict
 The avatar showed promising conversational personality, boundary consistency, and transparency about its AI identity. The most notable weakness in the transcript was the unresolved location clarification. Dialogue efficiency and repair strategies also need improvement.
 
-**Preliminary overall score: 7.1/10.** This is a qualitative judgement based on one conversation, not a statistically reliable benchmark, product certification, or official assessment by Nuance Labs.
+**Preliminary overall score: 7.4/10.** This is a qualitative judgement based on one conversation, not a statistically reliable benchmark, product certification, or official assessment by Nuance Labs.
 
 ## 6. Recommended follow-up tests
 1. Test Nigerian English and place-name recognition with multiple speakers.
