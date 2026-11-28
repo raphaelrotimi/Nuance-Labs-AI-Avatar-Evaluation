@@ -10,6 +10,31 @@ The aim is to demonstrate an evidence-based workflow relevant to AI Evaluator, L
 
 > **Scope limitation:** The assessment is based on a transcript retrieved from the user's Canva-shared conversation. The transcript may contain automatic speech-recognition errors. The original audio/video have not been fully audited for acoustic quality, exact spoken wording, or frame-accurate lip synchronisation. Scores are preliminary evaluator judgements, not official Nuance Labs ratings or objective benchmark results.
 
+
+
+## Original AI Avatar Conversation
+
+To support transparency and independent review, the original AI avatar conversation used in this evaluation is available below.
+
+"Watch the Original Nuance Labs AI Avatar Conversation" (https://canva.link/mu7w6nf8vxtn92h)
+
+The recording provides the conversational context for the assessment, including speech understanding, conversational naturalness, emotional intelligence, context retention, and boundary management.
+
+## Evaluation documentation:
+
+- "Evaluation Report" (evaluation-report.md)
+- "Scoring Matrix" (scoring-matrix.md)
+- "Findings and Recommendations" (findings-and-recommendations.md)
+- "Evaluation Methodology" (evaluation-methodology.md)
+
+> **Note:** This is an independent evaluation conducted for portfolio and learning purposes. It is not an official Nuance Labs assessment or endorsement.
+
+
+
+
+
+
+
 ## Preliminary scorecard
 
 | Dimension | Score / 10 |
@@ -22,7 +47,7 @@ The aim is to demonstrate an evidence-based workflow relevant to AI Evaluator, L
 | Speech understanding | 5.0 |
 | Factual consistency | 7.0 |
 | Conversational flow | 7.5 |
-| **Overall mean** | **7.1** |
+| **Overall mean** | **7.4/10** |
 
 The scores are qualitative and based on one conversation. Speech-understanding and factual-consistency scores have lower confidence due to transcript limitations and lack of external fact-checking.
 
