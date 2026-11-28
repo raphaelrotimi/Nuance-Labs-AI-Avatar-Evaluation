@@ -1,0 +1,53 @@
+# Nuance Labs AI Avatar — Conversational Evaluation
+
+**Evaluator:** Raphael Rotimi | **Date:** 28 November 2026  
+**Status:** Preliminary, transcript-based independent case study
+
+## Overview
+This project documents a qualitative review of a conversational AI avatar. It assesses conversational naturalness, emotional responsiveness, context retention, response relevance, boundary management, speech understanding, factual consistency, and conversational flow.
+
+The aim is to demonstrate an evidence-based workflow relevant to AI Evaluator, LLM Quality Analyst, AI Trainer, and conversational AI QA roles.
+
+> **Scope limitation:** The assessment is based on a transcript retrieved from the user's Canva-shared conversation. The transcript may contain automatic speech-recognition errors. The original audio/video have not been fully audited for acoustic quality, exact spoken wording, or frame-accurate lip synchronisation. Scores are preliminary evaluator judgements, not official Nuance Labs ratings or objective benchmark results.
+
+## Preliminary scorecard
+
+| Dimension | Score / 10 |
+|---|---:|
+| Conversational naturalness | 8.5 |
+| Emotional intelligence | 8.0 |
+| Context retention | 7.0 |
+| Response relevance | 7.0 |
+| Boundary management | 9.0 |
+| Speech understanding | 5.0 |
+| Factual consistency | 7.0 |
+| Conversational flow | 7.5 |
+| **Overall mean** | **7.1** |
+
+The scores are qualitative and based on one conversation. Speech-understanding and factual-consistency scores have lower confidence due to transcript limitations and lack of external fact-checking.
+
+## Key findings
+- The avatar generally maintained a natural, personable style.
+- It consistently maintained a boundary when the user repeatedly pressed to discuss a topic it had declined.
+- It disclosed that it was an AI and explained its human-like presentation.
+- The exchange about the user's location (Lagos) showed repeated misunderstanding and ineffective conversational repair.
+- Some follow-up questions and transitions were repetitive.
+
+## Repository map
+- `evaluation/` — report, scoring matrix, findings
+- `test-cases/` — proposed tests, not yet executed
+- `evidence/` — conversation summary and evidence limitations
+- `methodology/` — evaluation process and reproducibility guidance
+
+## Privacy and evidence
+This repository intentionally excludes the original recording, private Canva link, and full transcript. Obtain permission before publishing recordings, identifiable information, or third-party material. Use only short, necessary excerpts and redact personal details.
+
+## Next steps
+1. Verify ambiguous transcript passages against the original recording.
+2. Conduct a separate audio review for intelligibility, pronunciation, latency, interruptions, and voice naturalness.
+3. Review video frames for lip synchronisation and visual consistency.
+4. Run the proposed test cases across multiple sessions before treating the scorecard as a benchmark.
+5. Record model/version, date, environment, prompts, responses, and evidence for each future test.
+
+**Evaluator:** Raphael Rotimi  
+GitHub: https://github.com/raphaelrotimi
