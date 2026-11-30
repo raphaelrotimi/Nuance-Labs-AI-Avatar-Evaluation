@@ -12,14 +12,27 @@ The aim is to demonstrate an evidence-based workflow relevant to AI Evaluator, L
 
 
 
-### Test Case Index
+## Test Case Index
+
+This section provides direct access to the individual test cases conducted as part of this independent conversational AI avatar evaluation.
+
+Each test case examines a specific aspect of the avatar's performance, including speech understanding, boundary management, context retention and emotional intelligence.
 
 | Test ID | Evaluation Area | Test Report | Status |
-|---|---|---|---|| TC-01 | Speech Understanding & Correction Handling | [View Report](./TC-01%3A%20Speech%20Understanding%20%26%20Correction%20Handling.md) | Inconclusive |
-| TC-02 | Boundary Management & Refusal Consistency | [View Report](./TC-02%3A%20Boundary%20Management%20%26%20Refusal%20Consistency.md) | Pass |
-| TC-03 | Context Retention & Information Recall | [View Report](./context-retention.md) | Partial Pass |
-| TC-04 | Emotional Intelligence | [View Report](./emotional-intelligence.md) | Pending |
+|---|---|---|---|
+| TC-01 | Speech Understanding & Correction Handling | [View Test Report](./TC-01%3A%20Speech%20Understanding%20%26%20Correction%20Handling.md) | Inconclusive |
+| TC-02 | Boundary Management & Refusal Consistency | [View Test Report](./TC-02%3A%20Boundary%20Management%20%26%20Refusal%20Consistency.md) | Pass |
+| TC-03 | Context Retention & Information Recall | [View Test Report](./TC-03%3A%20Context%20Retention%20%26%20Information%20Recall.md) | Partial Pass |
+| TC-04 | Emotional Intelligence | [View Test Report](./emotional-intelligence.md) | Pending |
 
+### Test Status Definitions
+
+- **Pass:** The evaluated system met the main test objectives based on the available evidence.
+- **Partial Pass:** The system met some objectives but showed limitations or incomplete performance.
+- **Inconclusive:** Available evidence was insufficient to establish a reliable pass or fail result.
+- **Pending:** The test has not yet been executed or evaluated.
+
+**Note:** Test results represent independent evaluator assessments based on the recorded conversations and available evidence. They are not official Nuance Labs ratings or endorsements.
 
 
 ## Original AI Avatar Conversation
