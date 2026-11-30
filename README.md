@@ -12,6 +12,20 @@ The aim is to demonstrate an evidence-based workflow relevant to AI Evaluator, L
 
 
 
+## Test Case Index
+
+The following test cases form the independent conversational AI avatar evaluation. Each test ID maps directly to its corresponding report.
+
+| Test ID | Evaluation Area | Test Report | Status |
+|---|---|---|---|
+| TC-01 | Speech Understanding & Correction Handling | [View Report](speech-understanding.md) | Inconclusive |
+| TC-02 | Boundary Management & Refusal Consistency | [View Report](boundary-management.md) | Pass |
+| TC-03 | Context Retention & Information Recall | [View Report](context-retention.md) | Partial Pass |
+| TC-04 | Emotional Intelligence | [View Report](emotional-intelligence.md) | Not Yet Executed |
+
+
+
+
 ## Original AI Avatar Conversation
 
 To support transparency and independent review, the original AI avatar conversation used in this evaluation is available below.
