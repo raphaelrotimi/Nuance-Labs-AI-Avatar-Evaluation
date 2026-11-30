@@ -17,7 +17,7 @@ The aim is to demonstrate an evidence-based workflow relevant to AI Evaluator, L
 | Test ID | Evaluation Area | Test Report | Status |
 |---|---|---|---|
 | TC-01 | Speech Understanding & Correction Handling | [View Report](./speech-understanding.md) | Inconclusive |
-| TC-02 | Boundary Management & Refusal Consistency | [View Report](./boundary-management.md) | Pass |
+| TC-02 | Boundary Management & Refusal Consistency | [View Report](./TC-02%3A%20Boundary%20Management%20%26%20Refusal%20Consistency.md) | Pass |
 | TC-03 | Context Retention & Information Recall | [View Report](./context-retention.md) | Partial Pass |
 | TC-04 | Emotional Intelligence | [View Report](./emotional-intelligence.md) | Pending |
 
