@@ -20,6 +20,8 @@ The evaluation examines the avatar from the perspective of an actual human user,
 
 The findings represent the evaluator's independent observations and assessments based on the recorded interactions. This project is not an official Nuance Labs evaluation or an assessment commissioned or endorsed by the company.
 
+
+
 ## Test Case Index
 
 This section provides direct access to the individual test cases conducted as part of this independent conversational AI avatar evaluation.
@@ -53,9 +55,6 @@ The five test cases examine different dimensions of conversational AI performanc
 **Evaluation Note:** All results represent independent evaluator assessments based on recorded conversations and available evidence. Individual test scores are qualitative assessments, not official Nuance Labs performance ratings.
 
 **Disclaimer:** This project is an independent evaluation conducted for portfolio and research purposes. It is not an official Nuance Labs assessment, endorsement or representation of the company's internal testing process.
-
-
-
 
 
 
