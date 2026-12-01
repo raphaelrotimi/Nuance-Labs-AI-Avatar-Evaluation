@@ -245,8 +245,18 @@ Original Conversation Recording:
 
 https://canva.link/dc5ysutqtbg0bi0
 
+---
+
 ## 10. Disclaimer
 
-This is an independent evaluation conducted for portfolio and research purposes.
+This evaluation was independently conducted by Raphael Rotimi through direct interaction with the Nuance Labs conversational AI avatar.
 
-It is not an official Nuance Labs assessment, endorsement or representation of the company's internal testing process.
+The test results, observations, technical findings and recommendations represent the evaluator's independent assessment of the recorded conversation and available transcript.
+
+This project is intended for professional portfolio and research purposes. It is not an official Nuance Labs assessment, commissioned evaluation, endorsement or representation of the company's internal testing procedures.
+
+The evaluation score is subjective and should not be interpreted as an official performance rating or validated industry benchmark.
+
+---
+
+*Independent AI evaluation by Raphael Rotimi.*
