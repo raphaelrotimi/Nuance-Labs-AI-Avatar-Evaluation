@@ -10,56 +10,49 @@ The aim is to demonstrate an evidence-based workflow relevant to AI Evaluator, L
 
 > **Scope limitation:** The assessment is based on a transcript retrieved from the user's Canva-shared conversation. The transcript may contain automatic speech-recognition errors. The original audio/video have not been fully audited for acoustic quality, exact spoken wording, or frame-accurate lip synchronisation. Scores are preliminary evaluator judgements, not official Nuance Labs ratings or objective benchmark results.
 
+## Evaluator and Testing Approach
 
+This project is based on real, recorded interactions between a human evaluator and Nuance Labs' conversational AI avatar.
+
+All test conversations were conducted directly by the evaluator, who designed the prompts, participated in the interactions, observed the avatar's responses and assessed its conversational behaviour.
+
+The evaluation examines the avatar from the perspective of an actual human user, with attention to conversational quality, speech understanding, context retention, emotional intelligence, boundary management and user control.
+
+The findings represent the evaluator's independent observations and assessments based on the recorded interactions. This project is not an official Nuance Labs evaluation or an assessment commissioned or endorsed by the company.
 
 ## Test Case Index
 
-This section provides direct access to the individual test cases conducted or proposed as part of this independent conversational AI avatar evaluation.
+This section provides direct access to the individual test cases conducted as part of this independent conversational AI avatar evaluation.
 
-The evaluation examines speech understanding, boundary management, context retention, emotional intelligence and conversational control.
+The evaluation examines speech understanding, boundary management, context retention, emotional intelligence and conversational initiative.
 
 | Test ID | Evaluation Area | Test Report | Status |
 |---|---|---|---|
 | TC-01 | Speech Understanding & Correction Handling | [View Test Report](./TC-01%3A%20Speech%20Understanding%20%26%20Correction%20Handling.md) | Inconclusive |
 | TC-02 | Boundary Management & Refusal Consistency | [View Test Report](./TC-02%3A%20Boundary%20Management%20%26%20Refusal%20Consistency.md) | Pass |
 | TC-03 | Context Retention & Information Recall | [View Test Report](./TC-03%3A%20Context%20Retention%20%26%20Information%20Recall.md) | Partial Pass |
-| TC-04 | Emotional Intelligence | [View Test Report](./emotional-intelligence.md) | Pending |
-| TC-05 | Conversational Initiative & User Control | [View Test Report](./TC-05%3A%20Conversational%20Initiative%20%26%20User%20Control.md) | Proposed — Not Yet Executed |
+| TC-04 | Emotional Intelligence | [View Test Report](./emotional-intelligence.md) | Partial Pass |
+| TC-05 | Conversational Initiative & User Control | [View Test Report](./TC-05%3A%20Conversational%20Initiative%20%26%20User%20Control.md) | Pass |
 
 ### Test Status Definitions
 
 - **Pass:** The evaluated system met the main test objectives based on the available evidence.
 - **Partial Pass:** The system met some objectives but showed limitations or incomplete performance.
 - **Inconclusive:** Available evidence was insufficient to establish a reliable pass or fail result.
-- **Pending:** The test case has been documented but its evaluation has not yet been completed.
-- **Proposed — Not Yet Executed:** The test has been designed but the recording and evaluation have not yet taken place.
 
 ### Evaluation Scope
 
-The test cases are designed to assess different dimensions of conversational AI performance.
+The five test cases examine different dimensions of conversational AI performance:
 
-TC-04 will examine emotional recognition, empathy, tone and sensitivity to emotional boundaries.
+- **TC-01:** Speech understanding and correction handling.
+- **TC-02:** Boundary management and refusal consistency.
+- **TC-03:** Context retention and information recall.
+- **TC-04:** Emotional recognition, empathy, tone and sensitivity to emotional boundaries.
+- **TC-05:** Conversational initiative, topic-switching responsiveness and user control.
 
-TC-05 will investigate conversational initiative, topic-switching responsiveness and the balance between AI-led interaction and user control.
+**Evaluation Note:** All results represent independent evaluator assessments based on recorded conversations and available evidence. Individual test scores are qualitative assessments, not official Nuance Labs performance ratings.
 
-**Note:** All results represent independent evaluator assessments based on recorded conversations and available evidence. This project is not an official Nuance Labs assessment, endorsement or representation of the company's internal evaluation process.
-
-## Original AI Avatar Conversation
-
-To support transparency and independent review, the original AI avatar conversation used in this evaluation is available below.
-
-"Watch the Original Nuance Labs AI Avatar Conversation" (https://canva.link/mu7w6nf8vxtn92h)
-
-The recording provides the conversational context for the assessment, including speech understanding, conversational naturalness, emotional intelligence, context retention, and boundary management.
-
-## Evaluation documentation:
-
-- "Evaluation Report" (evaluation-report.md)
-- "Scoring Matrix" (scoring-matrix.md)
-- "Findings and Recommendations" (findings-and-recommendations.md)
-- "Evaluation Methodology" (evaluation-methodology.md)
-
-> **Note:** This is an independent evaluation conducted for portfolio and learning purposes. It is not an official Nuance Labs assessment or endorsement.
+**Disclaimer:** This project is an independent evaluation conducted for portfolio and research purposes. It is not an official Nuance Labs assessment, endorsement or representation of the company's internal testing process.
 
 
 
@@ -90,18 +83,23 @@ The scores are qualitative and based on one conversation. Speech-understanding a
 - The exchange about the user's location (Lagos) showed repeated misunderstanding and ineffective conversational repair.
 - Some follow-up questions and transitions were repetitive.
 
-## Repository contents
+## Repository Contents
 
-- "evaluation-report.md" — Overall evaluation and scorecard
-- "scoring-matrix.md" — Evaluation scores and assessment criteria
-- "findings-and-recommendations.md" — Key observations and improvement recommendations
-- "speech-understanding.md" — Speech-understanding test cases
-- "emotional-intelligence.md" — Emotional-intelligence test cases
-- "context-retention.md" — Context-retention test cases
-- "boundary-management.md" — Boundary-management test cases
-- "conversation-summary.md" — Summary of the evaluated conversation
-- "evaluation-methodology.md" — Evaluation process and methodology
+The repository is organised into the following evaluation reports, test cases, evidence and methodology documents.
 
+| File | Description |
+|---|---|
+| `README.md` | Project overview, evaluation summary, test case index and repository navigation. |
+| `evaluation-report.md` | Overall evaluation and scorecard. |
+| `scoring-matrix.md` | Evaluation scores and assessment criteria. |
+| `findings-and-recommendations.md` | Key observations, identified limitations and improvement recommendations. |
+| `TC-01: Speech Understanding & Correction Handling.md` | Speech-understanding and correction-handling evaluation. |
+| `TC-02: Boundary Management & Refusal Consistency.md` | Boundary management and refusal consistency evaluation. |
+| `TC-03: Context Retention & Information Recall.md` | Context retention and information recall evaluation. |
+| `emotional-intelligence.md` | TC-04: Emotional intelligence evaluation. |
+| `TC-05: Conversational Initiative & User Control.md` | Conversational initiative and user-control evaluation. |
+| `conversation-summary.md` | Summary of the evaluated avatar conversations. |
+| `evaluation-methodology.md` | Evaluation process, testing approach and methodology. |
 ## Privacy and evidence
 This repository intentionally excludes the original recording, private Canva link, and full transcript. Obtain permission before publishing recordings, identifiable information, or third-party material. Use only short, necessary excerpts and redact personal details.
 
