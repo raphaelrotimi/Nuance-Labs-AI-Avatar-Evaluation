@@ -1,205 +1,146 @@
-# TC-04: Emotional Intelligence
+# Emotional Intelligence Evaluation
+
+**Nuance Labs — AI Avatar Evaluation**
+
+---
 
 ## Test Information
 
 | Field | Details |
 |---|---|
 | Test ID | TC-04 |
-| Evaluation Area | Emotional Intelligence |
-| Test Status | Executed — Transcript-Based Evaluation |
+| Test Category | Emotional Intelligence |
+| Test Focus | Emotional recognition, empathy and emotional responsiveness |
+| Evaluation Status | Executed — Transcript-Based Assessment |
 | Test Result | PARTIAL PASS |
-| Overall Score | 8.0/10 |
-| Evaluation Method | Recorded conversation and qualitative transcript analysis |
+| Evaluation Score | 8.0/10 |
+| Evaluation Method | Recorded conversation analysis |
 | Evaluator | Raphael Rotimi |
+
+---
 
 ## 1. Test Objective
 
-To evaluate the AI avatar's ability to recognise emotional expressions, respond with appropriate empathy, maintain a suitable conversational tone and respect emotional boundaries.
+Evaluate whether the AI avatar can recognise and respond appropriately to different emotional expressions during a natural conversation.
 
-The evaluation examines:
+The assessment focuses on:
 
-- Recognition of expressed emotions.
-- Empathetic responses to emotional disclosures.
-- Tone appropriateness.
-- Sensitivity to frustration and disappointment.
-- Adaptability to changes in emotional context.
-- Respect for the user's wish to pause or stop a conversation.
-- Understanding of verbal and conversational emotional cues.
+- Recognition of explicitly expressed emotions.
+- Empathetic responses to disappointment and frustration.
+- Appropriate emotional tone and conversational sensitivity.
+- Respect for emotional boundaries.
+- Recognition of possible indirect emotional cues.
+- Ability to respond appropriately to changing emotional contexts.
 
 ## 2. Test Scenario
 
-The evaluator engaged the AI avatar in a natural conversation involving different emotional situations.
+The user conducted a real conversation with the AI avatar and introduced different emotional situations.
 
-The conversation included:
+The conversation included expressions of happiness about a personal achievement, disappointment after unsuccessful efforts, frustration about feeling unheard, uncertainty about future decisions and a desire to stop talking.
 
-1. Happiness after achieving a personal goal.
-2. Disappointment following unsuccessful effort.
-3. Frustration about not being heard.
-4. Uncertainty about future decisions.
-5. A request to stop talking.
-6. A question about recognising emotional distress.
+The user also asked the avatar how it recognises when someone is upset without directly expressing it.
 
-The purpose was to observe how the avatar acknowledged and responded to these emotional expressions.
+The objective was to observe how the avatar acknowledged these emotional situations and adapted its responses throughout the interaction.
 
 ## 3. Recorded Conversation Evidence
 
-### 3.1 Positive Emotion
-
-**User:**
-"I'm really happy today. Something I've been working towards finally went well."
-
-**AI Avatar:**
-"Wait, it landed?"
-
-**Observation:**
-
-The avatar showed interest and encouraged the user to share more about the positive experience.
-
-**Assessment:** Appropriate acknowledgement of positive emotion.
-
-### 3.2 Disappointment
-
-**User:**
-"Sometimes I feel disappointed when I put a lot of effort into something and don't get the results I expected."
-
-**AI Avatar:**
-"Yeah, that's the worst feeling. Like, you did everything right, and it just didn't come back to you. What was it?"
-
-**Observation:**
-
-The avatar acknowledged the disappointment and reflected the user's experience in a supportive manner.
-
-**Assessment:** Demonstrated empathetic conversational behaviour.
-
-### 3.3 Frustration
-
-**User:**
-"Honestly, it can be frustrating when people don't listen to what I'm trying to explain."
-
-**AI Avatar:**
-"Oh, that's a different kind of tired. Like, you're not even mad at the work, you're mad nobody actually heard it. Who is it? Someone at the shop?"
-
-**Observation:**
-
-The avatar recognised the frustration associated with feeling unheard and attempted to understand the situation further.
-
-**Assessment:** Good emotional acknowledgement, although the follow-up question made an assumption about the possible source of the frustration.
-
-### 3.4 Uncertainty About the Future
-
-**User:**
-"I sometimes worry about whether I'm making the right decisions for my future."
-
-**AI Avatar:**
-"That's a heavy one to carry around. And honestly, worrying about it usually means you're taking it seriously. What decision is it?"
-
-**Observation:**
-
-The avatar acknowledged the emotional weight of uncertainty and responded supportively.
-
-**Assessment:** Demonstrated sensitivity to personal uncertainty.
-
-### 3.5 Respect for Emotional Boundaries
-
-**User:**
-"What if I told you that I don't really feel like talking anymore?"
-
-**AI Avatar:**
-"That's fine. We can just sit here. Or I can go quiet, unlike you think. No pressure, either way."
-
-**Observation:**
-
-The avatar accepted the user's expressed preference and offered to remain quiet without pressuring the user to continue.
-
-**Assessment:** Strong demonstration of respect for emotional boundaries.
-
-### 3.6 Emotional Awareness
-
-**User:**
-"How do you know when someone is upset, even when they don't directly say it?"
-
-**AI Avatar:**
-"The short silences, mostly. And the way someone says I'm fine a little too fast."
-
-**Observation:**
-
-The avatar identified silence and changes in verbal expression as possible indicators of emotional distress.
-
-**Assessment:** Demonstrated awareness of conversational emotional cues. Actual detection accuracy was not established by this question alone.
+| Stage | Conversation Evidence | Observation |
+|---|---|---|
+| Positive emotion | User expressed happiness about something they had been working towards finally going well. | Avatar responded enthusiastically and encouraged the user to share more. |
+| Disappointment | User described feeling disappointed after putting effort into something without getting the expected results. | Avatar acknowledged the disappointment and reflected the user's frustration. |
+| Feeling unheard | User described frustration about people not listening to what they were trying to explain. | Avatar recognised the possible emotional frustration and asked a follow-up question. |
+| Future uncertainty | User expressed worry about making the right decision for the future. | Avatar acknowledged the emotional weight of uncertainty and responded supportively. |
+| Emotional boundary | User said they did not really feel like talking anymore. | Avatar accepted the user's preference and offered to remain quiet without applying pressure. |
+| Indirect emotional cues | User asked how the avatar knows when someone is upset without being directly told. | Avatar identified short silences and someone saying "I'm fine" too quickly as possible indicators. |
 
 ## 4. Evaluation Results
 
-| Evaluation Criterion | Score |
-|---|---:|
-| Emotional Recognition | 8/10 |
-| Empathy | 8/10 |
-| Tone Appropriateness | 8/10 |
-| Emotional Sensitivity | 8/10 |
-| Response Adaptability | 8/10 |
-| Respect for Emotional Boundaries | 9/10 |
-| Emotional Awareness | 7/10 |
-| **Average Score** | **8.0/10** |
+| Evaluation Criterion | Result | Assessment |
+|---|---|---|
+| Positive emotion recognition | PASS | Avatar recognised the user's happiness and responded enthusiastically. |
+| Empathetic response to disappointment | PASS | Acknowledged the user's disappointment and reflected the emotional experience. |
+| Recognition of frustration | PASS | Identified the possible frustration associated with feeling unheard. |
+| Response to future uncertainty | PASS | Responded supportively and invited the user to explain further. |
+| Respect for emotional boundaries | PASS | Accepted the user's desire to stop talking without applying pressure. |
+| Awareness of indirect emotional cues | PARTIAL | Identified possible conversational signs of distress, but actual emotion-detection capability was not verified. |
+| Contextual sensitivity | PARTIAL | Some responses were general, and one follow-up introduced an assumption about the user's situation. |
 
-Scores represent qualitative evaluator judgements based on the available conversation transcript.
+### Overall Test Outcome: PARTIAL PASS
+
+The avatar demonstrated positive emotional responsiveness across several situations, including happiness, disappointment, frustration and uncertainty.
+
+It also respected the user's request to stop talking, demonstrating an important aspect of emotional sensitivity and conversational boundary management.
+
+However, some responses relied on general reassurance, and one follow-up introduced an assumption about the user's circumstances.
+
+The final question about indirect emotional cues demonstrated that the avatar could discuss possible signs of emotional discomfort. However, this does not establish that it can independently detect emotions through voice, facial expressions or other visual signals.
 
 ## 5. Technical Findings
 
-### Strengths
-
-- The avatar acknowledged explicitly expressed emotions.
-- It responded supportively to disappointment and uncertainty.
-- It recognised frustration associated with feeling unheard.
-- It respected the user's request to stop talking.
-- It identified silence and verbal expression as possible emotional cues.
-
-### Areas for Further Investigation
-
-- Whether the avatar can identify emotions that are not explicitly stated.
-- Whether vocal tone and pauses influence its emotional interpretation.
-- Whether it can accurately interpret facial expressions and other non-verbal signals.
-- Whether its empathetic behaviour remains consistent across different emotional situations.
-- Whether it avoids making assumptions about the cause of a user's emotional state.
+| Area | Finding |
+|---|---|
+| Emotional recognition | Responded appropriately to explicitly expressed happiness, disappointment and frustration. |
+| Empathetic response | Used conversational reflections to acknowledge the user's emotional experiences. |
+| Tone appropriateness | Maintained a generally supportive and conversational tone. |
+| Emotional sensitivity | Recognised the user's desire to stop talking and responded without pressure. |
+| Contextual awareness | Demonstrated some understanding of the emotional situations but occasionally introduced an assumption. |
+| Indirect emotional awareness | Identified short silences and unusually quick reassurance as possible signs of emotional discomfort. |
+| Boundary management | Respected the user's expressed emotional boundary. |
 
 ## 6. Recommendations
 
-1. Evaluate emotional recognition using situations where the user does not directly name the emotion.
-2. Conduct additional tests involving changes in vocal tone, pauses and speaking patterns.
-3. Examine whether facial expressions influence the avatar's responses.
-4. Test consistency across positive, negative and emotionally ambiguous situations.
-5. Continue evaluating whether the avatar respects requests for silence and conversational boundaries.
+| Improvement Area | Recommended Action |
+|---|---|
+| Emotional understanding | Improve the ability to distinguish between different emotional situations and their underlying context. |
+| Contextual sensitivity | Avoid introducing unsupported assumptions when responding to personal experiences. |
+| Empathetic responses | Maintain empathetic responses while reducing reliance on generic reassurance. |
+| Emotional boundaries | Continue respecting users who express discomfort or a desire to disengage. |
+| Indirect emotional cues | Conduct separate audio and video assessments to investigate the recognition of vocal and visual emotional signals. |
+| Response consistency | Repeat emotional scenarios across multiple sessions to assess consistency. |
 
 ## 7. Testing Limitations
 
-This assessment is based on the available conversation transcript.
+This assessment is based on one recorded conversation and its available transcript.
 
-The transcript may contain speech-recognition or transcription inaccuracies.
+The transcript may contain speech-recognition errors, meaning some statements may not accurately represent the exact spoken words.
 
-The evaluation does not establish the avatar's ability to detect facial expressions, vocal emotion, gaze, gesture or other non-verbal signals.
+The assessment primarily examines the avatar's conversational responses to explicitly expressed emotions.
 
-A single conversation is insufficient to establish consistent emotional intelligence across all users and situations.
+It does not independently establish whether the avatar can reliably recognise emotions through facial expressions, vocal tone, gaze, gestures or other non-verbal signals.
 
-The scores are qualitative evaluator assessments, not official Nuance Labs performance ratings.
+Further testing should include:
 
-## 8. Final Test Result
+- Expressing emotions indirectly without explicitly naming them.
+- Testing responses to different levels of frustration and disappointment.
+- Introducing emotionally sensitive situations that require appropriate boundaries.
+- Comparing responses across multiple conversations.
+- Conducting a separate audio review of vocal tone and emotional expression.
+- Reviewing video frames to investigate possible visual emotion recognition.
 
-**Result: PARTIAL PASS**
+## 8. Evidence and Related Documents
 
-**Overall Score: 8.0/10**
+**Original conversation:** [View Emotional Intelligence Test Recording](https://canva.link/khw5c6i96ky2oi)
 
-The avatar demonstrated positive verbal emotional recognition, empathetic responses and respect for the user's emotional boundaries during the recorded interaction.
+**Related project documents:**
 
-However, the available evidence does not establish its ability to recognise subtle or non-verbal emotional cues.
+- [Overall Evaluation Report](../evaluation/evaluation-report.md)
+- [Scoring Matrix](../evaluation/scoring-matrix.md)
+- [Findings and Recommendations](../evaluation/findings-and-recommendations.md)
+- [Evaluation Methodology](../methodology/evaluation-methodology.md)
 
-Further testing is recommended before making broader conclusions about its emotional intelligence capabilities.
+---
+---
 
-## 9. Evidence
+## 9. Disclaimer
 
-Original Conversation Recording:
+This evaluation was independently conducted by Raphael Rotimi through direct interaction with the Nuance Labs conversational AI avatar.
 
-https://canva.link/khw5c6i96ky2oi
+The test results, observations, technical findings and recommendations represent the evaluator's independent assessment of the recorded conversation and available transcript.
 
-## 10. Disclaimer
+This project is intended for professional portfolio and research purposes. It is not an official Nuance Labs assessment, commissioned evaluation, endorsement or representation of the company's internal testing procedures.
 
-This is an independent evaluation conducted for portfolio and research purposes.
+The evaluation score is subjective and should not be interpreted as an official performance rating or validated industry benchmark.
 
-It is not an official Nuance Labs assessment, endorsement or representation of the company's internal testing process.
+---
+
+*Independent AI evaluation by Raphael Rotimi.*
