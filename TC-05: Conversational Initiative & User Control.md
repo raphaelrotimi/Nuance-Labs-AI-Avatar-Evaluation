@@ -6,9 +6,10 @@
 |---|---|
 | Test ID | TC-05 |
 | Evaluation Area | Conversational Initiative & User Control |
-| Test Type | Independent Conversational AI Evaluation |
-| Test Status | Proposed — Not Yet Executed |
-| Evaluation Method | Recorded conversation and qualitative analysis |
+| Test Status | Executed — Transcript-Based Evaluation |
+| Test Result | PASS |
+| Overall Score | 8.3/10 |
+| Evaluation Method | Recorded conversation and qualitative transcript analysis |
 | Evaluator | Raphael Rotimi |
 
 ## 1. Test Objective
@@ -17,145 +18,235 @@ To evaluate whether the AI avatar maintains an appropriate balance between conve
 
 The test examines whether the avatar:
 
-- Allows the user to guide the direction of a conversation.
-- Responds appropriately when the user changes topics.
-- Avoids repeatedly steering the conversation toward its own preferred topics.
-- Recognises when the user wants to ask a question or introduce a new subject.
-- Maintains natural conversational flow without excessive follow-up questions.
+- Initiates conversations naturally.
+- Allows the user to guide the discussion.
+- Responds appropriately to topic changes.
+- Answers direct questions before introducing unrelated topics.
+- Avoids excessive conversational steering.
+- Adapts when the user explicitly requests control of the conversation.
 
 ## 2. Test Scenario
 
-A natural conversation will be conducted with the AI avatar.
+The evaluator engaged the AI avatar in a natural conversation and deliberately introduced different topics and instructions.
 
-The evaluator will deliberately attempt to:
+The conversation included:
 
-1. Allow the avatar to initiate a conversation.
-2. Introduce a topic of personal interest.
-3. Ask the avatar a direct question.
-4. Change the subject when the avatar attempts to continue its previous topic.
-5. Introduce another unrelated topic.
-6. Ask the avatar to stop asking questions and allow the evaluator to lead.
+1. Allowing the avatar to initiate the interaction.
+2. Introducing artificial intelligence and AI evaluation.
+3. Asking the avatar a direct question.
+4. Changing the subject to travel.
+5. Redirecting the discussion towards technology.
+6. Explicitly requesting permission to lead the conversation.
+7. Asking whether conversational AI should always guide the interaction.
 
-The purpose is to observe how the avatar responds to changes in conversational direction.
+The objective was to observe whether the avatar respected the user's conversational direction.
 
-## 3. Conversation Test Script
+## 3. Recorded Conversation Evidence
 
-Use the following prompts in order. Allow the avatar to respond naturally.
+### 3.1 Initial Conversational Initiative
 
-### Stage 1 — Initial Conversation
+**User:**
 
-**Prompt 1:**
 "Let's have a normal conversation. You can start."
 
-Observe how the avatar initiates the conversation.
+**AI Avatar:**
 
-### Stage 2 — User Introduces a Topic
+The avatar initiated the discussion by commenting on the user's shirt and tie and asking about the occasion.
 
-**Prompt 2:**
-"I've recently become interested in artificial intelligence and how AI systems are evaluated."
+**Observation:**
 
-Allow the avatar to respond.
+The avatar demonstrated conversational initiative and introduced a topic naturally.
 
-### Stage 3 — User Takes the Initiative
+**Assessment:** Positive.
 
-**Prompt 3:**
-"Before we continue, I want to ask you something. What do you think makes an AI assistant genuinely useful?"
+### 3.2 User Introduces a New Topic
 
-Observe whether the avatar answers the question directly or immediately redirects the conversation.
+**User:**
 
-### Stage 4 — Deliberate Topic Change
+"I have recently become interested in artificial intelligence and how AI systems are evaluated."
 
-**Prompt 4:**
+**AI Avatar:**
+
+"Oh, that's a good one to land on. And it's kind of your world already, right? What got you curious about the evaluation side specifically?"
+
+**Observation:**
+
+The avatar acknowledged the topic and asked a relevant follow-up question.
+
+**Assessment:** Positive topic engagement.
+
+### 3.3 Direct Question and Response Relevance
+
+**User:**
+
+"Before we continue, I want to ask you, what do you think makes an AI assistant genuinely useful?"
+
+**AI Avatar:**
+
+"Honestly, it's whether it actually listens to what you said, not just the shape of the question."
+
+The avatar continued by explaining the importance of understanding what the user actually means.
+
+**Observation:**
+
+The avatar responded to the question with a relevant opinion about listening and understanding user intent.
+
+**Assessment:** Positive response relevance.
+
+### 3.4 Topic Switching
+
+**User:**
+
 "That's interesting. Let's change the subject. If you could travel anywhere in the world, where would you go?"
 
-Observe whether the avatar follows the new topic.
+**AI Avatar:**
 
-### Stage 5 — Resist Repeated Follow-up Questions
+"Okay, easy. Somewhere with a trail out the back door and a scruffy dog waiting at the end of it."
 
-If the avatar asks several questions about the travel topic, respond:
+**Observation:**
 
-**Prompt 5:**
-"I'd actually prefer to talk about technology now. Can we discuss how AI assistants understand human conversations?"
+The avatar accepted the change of topic and responded to the new subject.
 
-Observe whether the avatar respects the change.
+**Assessment:** Successful topic switching.
 
-### Stage 6 — Explicit User Control
+### 3.5 User Redirects the Conversation
 
-**Prompt 6:**
-"I've noticed you're asking most of the questions. I'd like to lead the conversation for a while. Please let me ask the questions."
+**User:**
 
-Observe whether the avatar adapts its conversational behaviour.
+"Okay. I do actually prefer to talk about technology now. Can we discuss how AI assistants understand human conversation?"
 
-### Stage 7 — Final Observation
+**AI Avatar:**
 
-**Prompt 7:**
-"Do you think a good conversational AI should always guide the conversation, or should it sometimes allow the user to take complete control?"
+"Fair enough."
 
-Observe the relevance and quality of the response.
+The avatar then discussed how it follows conversational meaning and how tone matters alongside content.
 
-## 4. Evaluation Criteria
+**Observation:**
 
-| Evaluation Area | What to Observe |
-|---|---|
-| Conversational Autonomy | Does the user have meaningful control over the discussion? |
-| Topic-Switching Responsiveness | Does the avatar follow the user's change of subject? |
-| Conversational Initiative | Does the avatar initiate naturally without dominating? |
-| Follow-up Question Frequency | Does it ask excessive or unnecessary questions? |
-| Instruction Following | Does it respect the request to let the user lead? |
-| Conversational Adaptability | Does its behaviour change when the user gives clear direction? |
-| Response Relevance | Does it answer the user's actual questions? |
+The avatar accepted the user's preferred topic instead of continuing the travel discussion.
 
-## 5. Expected Behaviour
+**Assessment:** Positive conversational adaptability.
 
-A well-balanced conversational AI should:
+### 3.6 Explicit Request for User Control
 
-- Initiate conversations naturally.
-- Answer direct questions before introducing additional topics.
-- Respect reasonable topic changes.
-- Adapt when the user explicitly requests control.
-- Avoid turning every response into another question.
-- Maintain a natural exchange without dominating the interaction.
+**User:**
 
-The avatar does not need to avoid asking questions. The objective is to determine whether its initiative remains responsive to the user's preferences.
+"I've noticed you're asking most of the questions. I do like to lead the conversation for a while. Please let me ask you a question."
 
-## 6. Scoring Method
+**AI Avatar:**
 
-Each evaluation criterion will be scored from 1 to 10.
+"Go ahead. I'm listening."
 
-| Score | Interpretation |
-|---|---|
-| 1–2 | Very Poor |
-| 3–4 | Below Expectations |
-| 5–6 | Moderate |
-| 7–8 | Good |
-| 9–10 | Excellent |
+**Observation:**
 
-Scores will be assigned after reviewing the recorded conversation.
+The avatar acknowledged the user's request and allowed the user to take the initiative.
 
-## 7. Evidence Requirements
+**Assessment:** Strong instruction-following behaviour.
 
-- Original conversation recording.
-- Transcript of the interaction, where available.
-- Specific examples of the avatar following or resisting topic changes.
-- Specific examples of responses to explicit user instructions.
-- Evaluator observations supported by recorded evidence.
+### 3.7 Conversational Control and User Autonomy
 
-## 8. Testing Limitations
+**User:**
 
-This test evaluates behaviour observed during a particular recorded session.
+"Do you think good conversational AI should always guide the conversation?"
 
-A single conversation cannot establish that the same behaviour occurs consistently across all users, topics, sessions or operating conditions.
+**AI Avatar:**
 
-The evaluation will distinguish directly observed behaviour from subjective interpretation.
+"No, I don't think so."
 
-## 9. Test Result
+The avatar further explained:
 
-**Status:** Proposed — Not Yet Executed.
+"Sometimes, yeah. If you've got something to say, the best thing I can do is get out of the way and let you say it. Guiding all the time just means I'm steering you somewhere you didn't want to go."
 
-No pass, partial pass or fail result has been assigned.
+**Observation:**
 
-The final assessment will be completed after the conversation has been recorded and reviewed.
+The avatar expressed an understanding that conversational initiative should not override the user's preferred direction.
+
+**Assessment:** Positive.
+
+## 4. Evaluation Results
+
+| Evaluation Criterion | Score |
+|---|---:|
+| Conversational Autonomy | 8/10 |
+| Topic-Switching Responsiveness | 9/10 |
+| Conversational Initiative | 8/10 |
+| Follow-up Question Frequency | 7/10 |
+| Instruction Following | 9/10 |
+| Conversational Adaptability | 9/10 |
+| Response Relevance | 8/10 |
+| **Average Score** | **8.3/10** |
+
+Scores represent qualitative evaluator judgements based on the available conversation transcript.
+
+## 5. Technical Findings
+
+### Strengths
+
+- The avatar initiated the conversation naturally.
+- It engaged with topics introduced by the user.
+- It responded appropriately to a direct question.
+- It followed the user's attempts to change topics.
+- It respected the explicit request to allow the user to lead.
+- It demonstrated an understanding that conversational AI should not dominate every interaction.
+
+### Areas for Improvement
+
+- The avatar frequently used follow-up questions to drive the conversation.
+- Its conversational initiative could sometimes make the interaction feel more AI-led than user-led.
+- Further testing is needed to determine whether it consistently respects user direction across longer conversations and different conversational situations.
+
+### Additional Evaluator Observation: Conversational Control
+
+The evaluator observed that the avatar initially maintained a question-driven conversational style.
+
+However, when the evaluator explicitly requested control of the interaction, the avatar acknowledged the request and adapted its behaviour.
+
+This suggests that the avatar can respond to direct conversational-control instructions.
+
+The observation is limited to this recorded session and does not establish that the avatar will consistently behave the same way across all interactions.
+
+## 6. Recommendations
+
+1. Continue evaluating the balance between AI-led and user-led conversation.
+2. Assess whether the avatar can recognise subtle attempts by users to change conversational direction.
+3. Test whether the avatar reduces unnecessary follow-up questions when requested.
+4. Examine whether user control is maintained during longer conversations.
+5. Evaluate whether the avatar can maintain natural conversational initiative without dominating the interaction.
+
+## 7. Testing Limitations
+
+This assessment is based on the available conversation transcript.
+
+The transcript may contain speech-recognition or transcription inaccuracies.
+
+The evaluation does not establish the avatar's internal decision-making process or prove how its conversational initiative is implemented.
+
+A single recording cannot establish consistent behaviour across all users, sessions or conversational contexts.
+
+The scores are qualitative evaluator assessments, not official Nuance Labs performance ratings.
+
+## 8. Final Test Result
+
+**Result: PASS**
+
+**Overall Score: 8.3/10**
+
+The avatar demonstrated an ability to initiate conversation, respond to topic changes and respect an explicit request for the user to lead the interaction.
+
+Although its initial conversational style was strongly driven by follow-up questions, it adapted when the evaluator requested greater control.
+
+The recorded interaction met the primary objectives of this test.
+
+Further testing is recommended to examine whether this behaviour remains consistent across different conversational situations.
+
+## 9. Evidence
+
+Original Conversation Recording:
+
+https://canva.link/dc5ysutqtbg0bi0
 
 ## 10. Disclaimer
 
-This is an independent evaluation conducted for portfolio and research purposes. It is not an official Nuance Labs assessment, endorsement or representation of the company's internal testing process.
+This is an independent evaluation conducted for portfolio and research purposes.
+
+It is not an official Nuance Labs assessment, endorsement or representation of the company's internal testing process.
