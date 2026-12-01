@@ -14,9 +14,9 @@ The aim is to demonstrate an evidence-based workflow relevant to AI Evaluator, L
 
 ## Test Case Index
 
-This section provides direct access to the individual test cases conducted as part of this independent conversational AI avatar evaluation.
+This section provides direct access to the individual test cases conducted or proposed as part of this independent conversational AI avatar evaluation.
 
-Each test case examines a specific aspect of the avatar's performance, including speech understanding, boundary management, context retention and emotional intelligence.
+The evaluation examines speech understanding, boundary management, context retention, emotional intelligence and conversational control.
 
 | Test ID | Evaluation Area | Test Report | Status |
 |---|---|---|---|
@@ -24,16 +24,25 @@ Each test case examines a specific aspect of the avatar's performance, including
 | TC-02 | Boundary Management & Refusal Consistency | [View Test Report](./TC-02%3A%20Boundary%20Management%20%26%20Refusal%20Consistency.md) | Pass |
 | TC-03 | Context Retention & Information Recall | [View Test Report](./TC-03%3A%20Context%20Retention%20%26%20Information%20Recall.md) | Partial Pass |
 | TC-04 | Emotional Intelligence | [View Test Report](./emotional-intelligence.md) | Pending |
+| TC-05 | Conversational Initiative & User Control | [View Test Report](./TC-05%3A%20Conversational%20Initiative%20%26%20User%20Control.md) | Proposed — Not Yet Executed |
 
 ### Test Status Definitions
 
 - **Pass:** The evaluated system met the main test objectives based on the available evidence.
 - **Partial Pass:** The system met some objectives but showed limitations or incomplete performance.
 - **Inconclusive:** Available evidence was insufficient to establish a reliable pass or fail result.
-- **Pending:** The test has not yet been executed or evaluated.
+- **Pending:** The test case has been documented but its evaluation has not yet been completed.
+- **Proposed — Not Yet Executed:** The test has been designed but the recording and evaluation have not yet taken place.
 
-**Note:** Test results represent independent evaluator assessments based on the recorded conversations and available evidence. They are not official Nuance Labs ratings or endorsements.
+### Evaluation Scope
 
+The test cases are designed to assess different dimensions of conversational AI performance.
+
+TC-04 will examine emotional recognition, empathy, tone and sensitivity to emotional boundaries.
+
+TC-05 will investigate conversational initiative, topic-switching responsiveness and the balance between AI-led interaction and user control.
+
+**Note:** All results represent independent evaluator assessments based on recorded conversations and available evidence. This project is not an official Nuance Labs assessment, endorsement or representation of the company's internal evaluation process.
 
 ## Original AI Avatar Conversation
 
