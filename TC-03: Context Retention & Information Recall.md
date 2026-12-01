@@ -75,6 +75,50 @@ However, its recall of specific details was abbreviated, and the professional-ve
 | Ambiguity handling | Recognised uncertainty around the meaning of "properly." |
 | Factual consistency | No definitive fabrication was established in the tested recall responses. |
 
+
+## Additional Evaluator Observation: Conversational Control
+
+During the recorded evaluation, the avatar frequently initiated
+follow-up questions and redirected the conversation toward
+topics selected by the AI.
+
+### Observed Behaviour
+
+- The avatar frequently introduced follow-up questions after
+  answering the user's questions.
+- It sometimes redirected questions back toward the user.
+- It repeatedly guided the discussion toward new topics.
+- After completing the context-recall exchange, it quickly
+  initiated another conversational direction.
+- The avatar maintained a question-driven interaction pattern
+  throughout much of the recording.
+
+### Evaluation Concern
+
+This behaviour raises a potential concern about conversational
+initiative imbalance and the user's ability to direct the
+interaction.
+
+Although proactive questioning can improve conversational
+engagement, excessive questioning may make an AI interaction
+feel like an interview rather than a balanced conversation.
+
+### Recommended Investigation
+
+Conduct a dedicated evaluation of conversational initiative,
+topic-switching responsiveness, user control and follow-up
+question frequency.
+
+**Important:** This is an evaluator observation from one
+recorded session, not a confirmed system-wide behaviour.
+
+**Impact on TC-03:** No change to the original result.
+The test remains PARTIAL PASS.
+
+
+
+
+
 ## 6. Recommendations
 
 | Improvement Area | Recommended Action |
