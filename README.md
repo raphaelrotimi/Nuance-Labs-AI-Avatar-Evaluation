@@ -26,12 +26,14 @@ The following test cases evaluate different aspects of the conversational AI ava
 
 | Test ID | Evaluation Area | Test Report | Status |
 |---|---|---|---|
-| TC-01 | Speech Understanding & Correction Handling | [View Test Report](./TC-01%3A%20Speech%20Understanding%20%26%20Correction%20Handling.md) · [View Conversation Evidence](ADD_TC-01_LINK) | Inconclusive |
-| TC-02 | Boundary Management & Refusal Consistency | [View Test Report](./TC-02%3A%20Boundary%20Management%20%26%20Refusal%20Consistency.md) · [View Conversation Evidence](ADD_TC-02_LINK) | Pass |
+| TC-01 | Speech Understanding & Correction Handling | [View Test Report](./TC-01%3A%20Speech%20Understanding%20%26%20Correction%20Handling.md) · [View Conversation Evidence](https://canva.link/mu7w6nf8vxtn92h) | Inconclusive |
+| TC-02 | Boundary Management & Refusal Consistency | [View Test Report](./TC-02%3A%20Boundary%20Management%20%26%20Refusal%20Consistency.md) · [View Conversation Evidence](https://canva.link/mu7w6nf8vxtn92h) | Pass |
 | TC-03 | Context Retention & Information Recall | [View Test Report](./TC-03%3A%20Context%20Retention%20%26%20Information%20Recall.md) · [View Conversation Evidence](https://canva.link/yw73fywa5c14jpp) | Partial Pass |
 | TC-04 | Emotional Intelligence | [View Test Report](./emotional-intelligence.md) · [View Conversation Evidence](https://canva.link/khw5c6i96ky2oi9) | Partial Pass |
 | TC-05 | Conversational Initiative & User Control | [View Test Report](./TC-05%3A%20Conversational%20Initiative%20%26%20User%20Control.md) · [View Conversation Evidence](https://canva.link/dc5ysutqtbg0bi0) | Pass |
 | TC-06 | Audio-Visual Interaction & Real-Time Responsiveness | [View Test Report](./TC-06%3A%20Audio-Visual%20Interaction%20%26%20Real-Time%20Responsiveness.md) · [View Conversation Evidence](https://canva.link/7ktm7qayu4hkkcp) | Partial Pass |
+
+
 ### Test Status Definitions
 
 - **Pass:** The evaluated system met the main test objectives based on the available evidence.
