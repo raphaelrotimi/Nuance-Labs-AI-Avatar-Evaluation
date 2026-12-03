@@ -119,7 +119,7 @@ Further testing should include:
 
 ## 8. Evidence and Related Documents
 
-**Original conversation:** [View Emotional Intelligence Test Recording](https://canva.link/khw5c6i96ky2oi)
+**Original conversation:** [Original TC-04 Conversation Recording](https://www.canva.com/d/KvC6Ns7QxS-UDNj)
 
 **Related project documents:**
 
