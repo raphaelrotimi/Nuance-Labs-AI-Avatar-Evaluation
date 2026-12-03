@@ -80,25 +80,30 @@ The scores are qualitative and based on one conversation. Speech-understanding a
 - It disclosed that it was an AI and explained its human-like presentation.
 - The exchange about the user's location (Lagos) showed repeated misunderstanding and ineffective conversational repair.
 - Some follow-up questions and transitions were repetitive.
-
+- 
 ## Repository Contents
 
-The repository is organised into the following evaluation reports, test cases, evidence and methodology documents.
+The repository contains the project documentation, six individual test cases, evaluation reports, scoring resources, and supporting evidence.
 
 | File | Description |
 |---|---|
-| `README.md` | Project overview, evaluation summary, test case index and repository navigation. |
-| `evaluation-report.md` | Overall evaluation and scorecard. |
-| `scoring-matrix.md` | Evaluation scores and assessment criteria. |
-| `findings-and-recommendations.md` | Key observations, identified limitations and improvement recommendations. |
-| `TC-01: Speech Understanding & Correction Handling.md` | Speech-understanding and correction-handling evaluation. |
-| `TC-02: Boundary Management & Refusal Consistency.md` | Boundary management and refusal consistency evaluation. |
-| `TC-03: Context Retention & Information Recall.md` | Context retention and information recall evaluation. |
-| `emotional-intelligence.md` | TC-04: Emotional intelligence evaluation. |
-| `TC-05: Conversational Initiative & User Control.md` | Conversational initiative and user-control evaluation. |
-| `TC-06: Audio-Visual Interaction & Real-Time Responsiveness.md` | Audio-Visual Interaction & Real-Time Responsiveness. |
-| `conversation-summary.md` | Summary of the evaluated avatar conversations. |
-| `evaluation-methodology.md` | Evaluation process, testing approach and methodology. |
+| `README.md` | Project overview, evaluation summary, test case index, and repository navigation. |
+| `TC-01: Speech Understanding & Correction Handling.md` | Evaluation of speech understanding, transcription accuracy, and correction handling. |
+| `TC-02: Boundary Management & Refusal Consistency.md` | Evaluation of boundary recognition, refusal consistency, and conversational redirection. |
+| `TC-03: Context Retention & Information Recall.md` | Evaluation of context retention and information recall across a conversation. |
+| `TC-04: emotional intelligence.md` | Emotional intelligence test case document. |
+| `TC-05: Conversational Initiative & User Control.md` | Evaluation of conversational initiative, topic switching, adaptability, and user control. |
+| `TC-06: Audio-Visual Interaction & Real-Time Responsiveness.md` | Evaluation of audio-visual interaction, listening behaviour, and real-time responsiveness. |
+| `emotional-intelligence.md` | Emotional intelligence evaluation report and supporting conversation evidence reference. |
+| `evaluation-report.md` | Overall evaluation summary, findings, and project scorecard. |
+| `evaluation-scorecard.webp` | Visual summary of the project's evaluation scores. |
+| `scoring-matrix.md` | Evaluation criteria, scoring categories, and assigned scores. |
+| `findings-and-recommendations.md` | Key evaluation findings, identified limitations, and recommendations for improvement. |
+| `conversation-summary.md` | Summary of the recorded avatar conversations used during testing. |
+| `evaluation-methodology.md` | Evaluation framework, testing procedures, assessment approach, and methodology. |
+
+
+
 ## Privacy and evidence
 This repository intentionally excludes the original recording, private Canva link, and full transcript. Obtain permission before publishing recordings, identifiable information, or third-party material. Use only short, necessary excerpts and redact personal details.
 
