@@ -119,7 +119,7 @@ Further testing should include:
 
 ## 8. Evidence and Related Documents
 
-**Original conversation:** [Original TC-04 Conversation Recording](https://www.canva.com/d/KvC6Ns7QxS-UDNj)
+**Original conversation:**  [Original TC-04 Conversation Recording](https://canva.link/zsidne8oaltqltn)
 
 **Related project documents:**
 
