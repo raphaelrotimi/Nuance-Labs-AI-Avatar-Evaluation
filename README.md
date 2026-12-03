@@ -20,22 +20,18 @@ The evaluation examines the avatar from the perspective of an actual human user,
 
 The findings represent the evaluator's independent observations and assessments based on the recorded interactions. This project is not an official Nuance Labs evaluation or an assessment commissioned or endorsed by the company.
 
-
-
 ## Test Case Index
 
-This section provides direct access to the individual test cases conducted as part of this independent conversational AI avatar evaluation.
-
-The evaluation examines speech understanding, boundary management, context retention, emotional intelligence and conversational initiative.
+The following test cases evaluate different aspects of the conversational AI avatar's performance. Each test includes a written evaluation report and a link to its recorded conversation evidence.
 
 | Test ID | Evaluation Area | Test Report | Status |
 |---|---|---|---|
-| TC-01 | Speech Understanding & Correction Handling | [View Test Report](./TC-01%3A%20Speech%20Understanding%20%26%20Correction%20Handling.md) | Inconclusive |
-| TC-02 | Boundary Management & Refusal Consistency | [View Test Report](./TC-02%3A%20Boundary%20Management%20%26%20Refusal%20Consistency.md) | Pass |
-| TC-03 | Context Retention & Information Recall | [View Test Report](./TC-03%3A%20Context%20Retention%20%26%20Information%20Recall.md) | Partial Pass |
-| TC-04 | Emotional Intelligence | [View Test Report](./emotional-intelligence.md) | Partial Pass |
-| TC-05 | Conversational Initiative & User Control | [View Test Report](./TC-05%3A%20Conversational%20Initiative%20%26%20User%20Control.md) | Pass |
-
+| TC-01 | Speech Understanding & Correction Handling | [View Test Report](./TC-01%3A%20Speech%20Understanding%20%26%20Correction%20Handling.md) · [View Conversation Evidence](ADD_TC-01_LINK) | Inconclusive |
+| TC-02 | Boundary Management & Refusal Consistency | [View Test Report](./TC-02%3A%20Boundary%20Management%20%26%20Refusal%20Consistency.md) · [View Conversation Evidence](ADD_TC-02_LINK) | Pass |
+| TC-03 | Context Retention & Information Recall | [View Test Report](./TC-03%3A%20Context%20Retention%20%26%20Information%20Recall.md) · [View Conversation Evidence](https://canva.link/yw73fywa5c14jpp) | Partial Pass |
+| TC-04 | Emotional Intelligence | [View Test Report](./emotional-intelligence.md) · [View Conversation Evidence](https://canva.link/khw5c6i96ky2oi9) | Partial Pass |
+| TC-05 | Conversational Initiative & User Control | [View Test Report](./TC-05%3A%20Conversational%20Initiative%20%26%20User%20Control.md) · [View Conversation Evidence](https://canva.link/dc5ysutqtbg0bi0) | Pass |
+| TC-06 | Audio-Visual Interaction & Real-Time Responsiveness | [View Test Report](./TC-06%3A%20Audio-Visual%20Interaction%20%26%20Real-Time%20Responsiveness.md) · [View Conversation Evidence](https://canva.link/7ktm7qayu4hkkcp) | Partial Pass |
 ### Test Status Definitions
 
 - **Pass:** The evaluated system met the main test objectives based on the available evidence.
@@ -51,6 +47,7 @@ The five test cases examine different dimensions of conversational AI performanc
 - **TC-03:** Context retention and information recall.
 - **TC-04:** Emotional recognition, empathy, tone and sensitivity to emotional boundaries.
 - **TC-05:** Conversational initiative, topic-switching responsiveness and user control.
+- **TC-06:** Audio-Visual Interaction & Real-Time Responsiveness. 
 
 **Evaluation Note:** All results represent independent evaluator assessments based on recorded conversations and available evidence. Individual test scores are qualitative assessments, not official Nuance Labs performance ratings.
 
@@ -97,6 +94,7 @@ The repository is organised into the following evaluation reports, test cases, e
 | `TC-03: Context Retention & Information Recall.md` | Context retention and information recall evaluation. |
 | `emotional-intelligence.md` | TC-04: Emotional intelligence evaluation. |
 | `TC-05: Conversational Initiative & User Control.md` | Conversational initiative and user-control evaluation. |
+| `TC-06: Audio-Visual Interaction & Real-Time Responsiveness.md` | Audio-Visual Interaction & Real-Time Responsiveness. |
 | `conversation-summary.md` | Summary of the evaluated avatar conversations. |
 | `evaluation-methodology.md` | Evaluation process, testing approach and methodology. |
 ## Privacy and evidence
